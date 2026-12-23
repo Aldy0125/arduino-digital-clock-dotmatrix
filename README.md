@@ -1,42 +1,14 @@
-# Arduino Uno Digital Clock with Dot Matrix Display + Temperature & Humidity
+# Jam digital Arduino dengan tampilan suhu dan kelembapan
 
-A smart digital clock project built using Arduino Uno, featuring a dot matrix display along with real-time temperature and humidity monitoring using DHT22 and RTC DS1307.
+Arduino Uno membaca waktu dari modul RTC DS1307 serta suhu dan kelembapan dari sensor DHT22. Empat modul matriks LED MAX7219 menampilkan informasi tersebut. Suhu dapat ditampilkan dalam °C dan °F. Pustaka MD_Parola mengatur animasi teks.
 
-## Features
+## Cara menjalankan
 
-* Real-time digital clock (RTC DS1307)
-* Dot matrix display (MAX7219)
-* Temperature monitoring (°C & °F)
-* Humidity display
-* Smooth animation effects using MD_Parola
-* Wokwi simulation support
+1. Buka program di folder `code/` menggunakan Arduino IDE.
+2. Pastikan pustaka `MD_Parola`, `MD_MAX72XX`, `DHT sensor library`, dan `Wire` untuk komunikasi I2C tersedia.
+3. Hubungkan komponen sesuai skema di folder `diagram/`.
+4. Unggah program ke Arduino Uno dan periksa tampilan waktu, suhu, dan kelembapan.
 
-## Hardware Components
+Rangkaian juga dapat disimulasikan di Wokwi.
 
-* Arduino Uno
-* MAX7219 Dot Matrix (4 modules)
-* DHT22 Sensor
-* RTC DS1307 Module
-
-## Libraries Used
-
-* MD_Parola
-* MD_MAX72XX
-* DHT sensor library
-* Wire (I2C)
-
-## Project Structure
-
-* `code/` → Arduino source code
-* `diagram/` → Circuit diagram
-
-## How to Run
-
-1. Open Arduino IDE
-2. Install required libraries
-3. Upload code to Arduino Uno
-4. Connect components as shown in diagram
-
-## Author
-
-**Aldy Putra Manurung**
+**Pembuat** — Aldy Putra Manurung
