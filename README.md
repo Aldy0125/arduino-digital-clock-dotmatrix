@@ -4,9 +4,9 @@ Arduino Uno membaca waktu dari modul RTC DS1307 serta suhu dan kelembapan dari s
 
 ## Cara menjalankan
 
-1. Buka program di folder `code/` menggunakan Arduino IDE.
-2. Pastikan pustaka `MD_Parola`, `MD_MAX72XX`, `DHT sensor library`, dan `Wire` untuk komunikasi I2C tersedia.
-3. Hubungkan komponen sesuai skema di folder `diagram/`.
+1. Buka [program jam digital](codedigital_clock.ino) menggunakan Arduino IDE. Simpan [berkas bentuk angka](Font7Seg.h) di folder yang sama agar baris `#include "Font7Seg.h"` dapat dibaca.
+2. Pastikan pustaka `MD_Parola`, `MD_MAX72XX`, `DHT sensor library`, `SPI`, serta `Wire` untuk komunikasi I2C tersedia.
+3. Hubungkan komponen sesuai [diagram sambungan](diagram.png) dan periksa nomor pin pada program.
 4. Unggah program ke Arduino Uno dan periksa tampilan waktu, suhu, dan kelembapan.
 
 Rangkaian juga dapat disimulasikan di Wokwi.
